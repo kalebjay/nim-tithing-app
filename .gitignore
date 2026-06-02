@@ -1,0 +1,7 @@
+# Nim compilation cache and binaries
+nimcache/
+tithing_app
+*.exe
+
+# Personal application data
+tithing_data.json
